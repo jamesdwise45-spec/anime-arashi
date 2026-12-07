@@ -1,0 +1,13 @@
+Anime Arashi: notices
+
+Fonts (SIL Open Font License 1.1; full texts in the licenses folder):
+- Barlow Condensed, Copyright 2017 The Barlow Project Authors
+- Inter, Copyright 2016 The Inter Project Authors
+- JetBrains Mono, Copyright 2020 The JetBrains Mono Project Authors
+
+Art:
+- Flame swirl, wind swirl and kunai icons: from the Arashiboards community forum's own style art, supplied by the Anime Arashi project owner.
+- Banners, background, ink brush, ink splash and empty-room art: original, generated for Anime Arashi.
+
+Anime Arashi is an unofficial fan project. It is not affiliated with or endorsed by the makers
+or publishers of any game it launches. Game names are used only to identify which game a page launches.
